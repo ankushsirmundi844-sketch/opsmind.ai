@@ -1,5 +1,4 @@
 # 🧠 OpsMind AI — Backend Setup Guide
-## Week 1 + Week 2 Complete
 
 ---
 
